@@ -4,6 +4,11 @@ import omeletImg from '../assets/images/onion_omelet.png';
 import chillaImg from '../assets/images/besan_chilla.png';
 import soyaSaladImg from '../assets/images/soya_chunks_salad.png';
 import paneerImg from '../assets/images/paneer_bhurji.png';
+import chickenEggFryImg from '../assets/images/chicken_egg_fry.png';
+import sproutsBhelImg from '../assets/images/sprouts_bhel.png';
+import masalaMakhanaImg from '../assets/images/masala_makhana.png';
+import sproutsChillaImg from '../assets/images/sprouts_chilla.png';
+import paneerParathaImg from '../assets/images/paneer_paratha.png';
 
 export const APP_DATA = {
     "appMeta": {
@@ -286,6 +291,196 @@ export const APP_DATA = {
             "image": paneerImg,
             "youtubeUrl": "https://www.youtube.com/results?search_query=paneer+bhurji+recipe",
             "createdAt": "2026-01-01T10:25:00Z"
+        },
+        {
+            "id": "rec_007",
+            "name": "Chicken Egg Fry",
+            "category": "main_course",
+            "cuisine": "Indian",
+            "dietType": "high-protein",
+            "difficulty": "medium",
+            "prepTime": 10,
+            "cookTime": 15,
+            "totalTime": 25,
+            "servings": 2,
+            "description": "A spicy and protein-packed dish made with chicken chunks and scrambled eggs.",
+            "ingredients": [
+                { "name": "Chicken breast", "quantity": 200, "unit": "g" },
+                { "name": "Eggs", "quantity": 2, "unit": "pieces" },
+                { "name": "Onion", "quantity": 0.5, "unit": "cup" },
+                { "name": "Tomato", "quantity": 0.5, "unit": "cup" },
+                { "name": "Spices (Chili, Turmeric)", "quantity": 1, "unit": "tbsp" }
+            ],
+            "steps": [
+                "Sauté chicken pieces until cooked.",
+                "Add onions and tomatoes.",
+                "Break eggs into the pan and scramble.",
+                "Mix everything with spices and cook for 5 minutes."
+            ],
+            "nutrition": {
+                "calories": 320,
+                "protein": 35,
+                "carbs": 8,
+                "fats": 15,
+                "fiber": 2
+            },
+            "tags": ["chicken", "egg", "spicy"],
+            "suitableFor": "muscle gain",
+            "image": chickenEggFryImg,
+            "youtubeUrl": "https://www.youtube.com/results?search_query=chicken+egg+fry+recipe",
+            "createdAt": "2026-01-13T10:00:00Z"
+        },
+        {
+            "id": "rec_008",
+            "name": "Sprouts Bhel",
+            "category": "salads",
+            "cuisine": "Healthy",
+            "dietType": "low-calorie",
+            "difficulty": "easy",
+            "prepTime": 10,
+            "cookTime": 0,
+            "totalTime": 10,
+            "servings": 2,
+            "description": "A crunchy and tangy snack made with sprouted moong beans and veggies.",
+            "ingredients": [
+                { "name": "Moong sprouts", "quantity": 1, "unit": "cup" },
+                { "name": "Onion", "quantity": 0.25, "unit": "cup" },
+                { "name": "Tomato", "quantity": 0.25, "unit": "cup" },
+                { "name": "Tamarind chutney", "quantity": 1, "unit": "tbsp" },
+                { "name": "Sev (optional)", "quantity": 1, "unit": "tbsp" }
+            ],
+            "steps": [
+                "Mix sprouts, onions, and tomatoes in a bowl.",
+                "Add salt, chaat masala, and chutney.",
+                "Toss well and garnish with sev/coriander.",
+                "Serve immediately."
+            ],
+            "nutrition": {
+                "calories": 150,
+                "protein": 8,
+                "carbs": 25,
+                "fats": 2,
+                "fiber": 6
+            },
+            "tags": ["snack", "healthy", "vegan"],
+            "suitableFor": "weight loss",
+            "image": sproutsBhelImg,
+            "youtubeUrl": "https://www.youtube.com/results?search_query=sprouts+bhel+recipe",
+            "createdAt": "2026-01-13T10:05:00Z"
+        },
+        {
+            "id": "rec_009",
+            "name": "Masala Makhana",
+            "category": "breakfast",
+            "cuisine": "Healthy",
+            "dietType": "low-calorie",
+            "difficulty": "easy",
+            "prepTime": 2,
+            "cookTime": 8,
+            "totalTime": 10,
+            "servings": 2,
+            "description": "Crunchy roasted fox nuts seasoned with aromatic spices.",
+            "ingredients": [
+                { "name": "Makhana (Fox nuts)", "quantity": 2, "unit": "cups" },
+                { "name": "Ghee", "quantity": 1, "unit": "tsp" },
+                { "name": "Turmeric powder", "quantity": 0.25, "unit": "tsp" },
+                { "name": "Chaat masala", "quantity": 0.5, "unit": "tsp" },
+                { "name": "Black salt", "quantity": 1, "unit": "pinch" }
+            ],
+            "steps": [
+                "Heat ghee in a pan.",
+                "Roast makhana on low heat until crisp.",
+                "Add spices and toss well.",
+                "Cool down and store or serve."
+            ],
+            "nutrition": {
+                "calories": 110,
+                "protein": 3,
+                "carbs": 20,
+                "fats": 2,
+                "fiber": 2
+            },
+            "tags": ["snack", "gluten-free", "light"],
+            "suitableFor": "weight loss",
+            "image": masalaMakhanaImg,
+            "youtubeUrl": "https://www.youtube.com/results?search_query=masala+makhana+recipe",
+            "createdAt": "2026-01-13T10:10:00Z"
+        },
+        {
+            "id": "rec_010",
+            "name": "Sprouts Chilla",
+            "category": "breakfast",
+            "cuisine": "Indian",
+            "dietType": "high-protein",
+            "difficulty": "medium",
+            "prepTime": 15,
+            "cookTime": 10,
+            "totalTime": 25,
+            "servings": 2,
+            "description": "Nutritious green pancakes made from ground moong bean sprouts.",
+            "ingredients": [
+                { "name": "Moong sprouts", "quantity": 1, "unit": "cup" },
+                { "name": "Green chili", "quantity": 2, "unit": "pieces" },
+                { "name": "Ginger", "quantity": 0.5, "unit": "inch" },
+                { "name": "Rice flour", "quantity": 1, "unit": "tbsp" },
+                { "name": "Oil", "quantity": 1, "unit": "tsp" }
+            ],
+            "steps": [
+                "Blend sprouts, chili, and ginger into a paste.",
+                "Mix in rice flour and salt.",
+                "Spread batter on a hot pan.",
+                "Cook with oil until crispy."
+            ],
+            "nutrition": {
+                "calories": 180,
+                "protein": 9,
+                "carbs": 30,
+                "fats": 3,
+                "fiber": 7
+            },
+            "tags": ["breakfast", "vegan", "healthy"],
+            "suitableFor": "balanced diet",
+            "image": sproutsChillaImg,
+            "youtubeUrl": "https://www.youtube.com/results?search_query=sprouts+chilla+recipe",
+            "createdAt": "2026-01-13T10:15:00Z"
+        },
+        {
+            "id": "rec_011",
+            "name": "Paneer Paratha",
+            "category": "breakfast",
+            "cuisine": "Indian",
+            "dietType": "vegetarian",
+            "difficulty": "medium",
+            "prepTime": 15,
+            "cookTime": 15,
+            "totalTime": 30,
+            "servings": 2,
+            "description": "Whole wheat flatbread stuffed with spiced cottage cheese filling.",
+            "ingredients": [
+                { "name": "Whole wheat flour dough", "quantity": 2, "unit": "balls" },
+                { "name": "Paneer (grated)", "quantity": 1, "unit": "cup" },
+                { "name": "Green chili", "quantity": 1, "unit": "piece" },
+                { "name": "Coriander leaves", "quantity": 1, "unit": "tbsp" },
+                { "name": "Butter/Ghee", "quantity": 1, "unit": "tbsp" }
+            ],
+            "steps": [
+                "Mix grated paneer with spices and herbs.",
+                "Stuff mixture into dough balls.",
+                "Roll out gently into circles.",
+                "Cook on tawa with butter/ghee until golden spots appear."
+            ],
+            "nutrition": {
+                "calories": 340,
+                "protein": 12,
+                "carbs": 40,
+                "fats": 14,
+                "fiber": 6
+            },
+            "tags": ["breakfast", "indian", "filling"],
+            "suitableFor": "bulk gain",
+            "image": paneerParathaImg,
+            "youtubeUrl": "https://www.youtube.com/results?search_query=paneer+paratha+recipe",
+            "createdAt": "2026-01-13T10:20:00Z"
         }
     ]
 };
